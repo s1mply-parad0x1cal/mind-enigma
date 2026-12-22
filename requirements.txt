@@ -3,7 +3,7 @@ backports.statistics==0.1.0
 cffi==2.0.0
 ConfigParser==7.2.0
 contextlib2==21.6.0
-docutils==0.23
+docutils==0.23.1
 filelock==3.29.1
 h2==4.3.0
 HTMLParser==0.0.2
